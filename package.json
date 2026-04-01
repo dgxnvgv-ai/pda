@@ -1,0 +1,13 @@
+{
+  "name": "product-manual-export-tools",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Manual Playwright export tools for TikTok Shop product analysis reports.",
+  "scripts": {
+    "manual:tiktok:product": "node scripts/manual_tiktok_shop_product_analysis_export.js",
+    "ui:tiktok:product": "node scripts/manual_tiktok_product_ui_server.js"
+  },
+  "dependencies": {
+    "playwright": "1.58.2"
+  }
+}
